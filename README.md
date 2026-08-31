@@ -2,6 +2,8 @@
 
 零第三方运行时依赖的 IP 质量和浏览器环境一致性检测网页。
 
+在线访问：[https://0x0bb9.github.io/ip-quality-dashboard/](https://0x0bb9.github.io/ip-quality-dashboard/)
+
 ## 检测内容
 
 - 通过浏览器直接访问 `https://ipinfo.io/json` 获取公网出口、城市、国家、ASN 和 IP 位置时区。
@@ -72,5 +74,9 @@ http://127.0.0.1:4173/?demo=1
 ```bash
 node --test
 ```
+
+## 部署
+
+推送到 `main` 分支后，GitHub Actions 会自动将静态网页部署到 GitHub Pages。部署配置位于 `.github/workflows/deploy-pages.yml`。
 
 风险分数是本项目本地、可解释的排查规则，不代表任何第三方平台的风控结论，也不应用于规避平台规则。
